@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "903239515024",
+    "firebase_url": "https://baitap5-60df8-default-rtdb.firebaseio.com",
+    "project_id": "baitap5-60df8",
+    "storage_bucket": "baitap5-60df8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903239515024:android:8d72386c379af8298b9115",
+        "android_client_info": {
+          "package_name": "com.example.bt5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "903239515024-v7c6f0jdq0ojrun0337elf6rva92295a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYWJlH_oR7A0iQc_wqeUPwRmV5Rh07OCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "903239515024-v7c6f0jdq0ojrun0337elf6rva92295a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

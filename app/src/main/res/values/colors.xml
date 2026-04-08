@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="movie_primary">#E50914</color> <!-- Netflix Red -->
+    <color name="movie_background">#141414</color>
+    <color name="movie_surface">#2F2F2F</color>
+    <color name="movie_text_secondary">#B3B3B3</color>
+    <color name="movie_accent">#FFD700</color> <!-- Gold for rating/highlights -->
+</resources>

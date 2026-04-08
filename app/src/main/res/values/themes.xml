@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.BT5" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/movie_primary</item>
+        <item name="colorPrimaryVariant">#B9090B</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/movie_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Background and surface. -->
+        <item name="android:windowBackground">@color/movie_background</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorSecondary">@color/movie_text_secondary</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/movie_background</item>
+    </style>
+</resources>
